@@ -1,22 +1,23 @@
-## Odoo Task
+## What
 
+<!-- Describe the observable change. Identify the Odoo version, modules and data or access changes. Use public references only. -->
+<!-- Find the owner in specs/README.md. Link the exact design and dependent PRs when relevant. -->
 - Odoo task:
-- Acceptance criteria covered:
+- Gate:
+- Plan:
+<!-- Use the task URL or #ID, then light or complete. For light work write “No plan required”.
+For complete work link the canonical plan.md, status and approval reference. -->
 
-## Task Workspace
+## Why
 
-- Workspace: `<task-id>-<slug>`
-- Workspace doctor: `task-workspace doctor <task-id> --phase pre-merge`
-- Repositories coordinated:
+<!-- Explain the problem and the acceptance criterion this resolves. -->
 
-## SDD
+## How tested
 
-- Gate: light / complete
-- Plan: `specs/...` / No plan required
-- Approval: not required / reference
+- Workspace doctor:
+<!-- Give the workspace and pre-merge result. -->
+<!-- Give the command or scenario, result and any unverified scope. Include compile, manifest, install or upgrade and smoke results as applicable. -->
 
-## Odoo Validation
+## Rollback
 
-- Compile/manifest checks:
-- Install/upgrade test:
-- Deploy/smoke: not required / evidence
+<!-- Explain how to undo the change and recover affected data or dependent versions if needed. -->
