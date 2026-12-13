@@ -4,6 +4,8 @@ This repository owns public Odoo 19 addons on base branch `19.0`.
 
 ## Task Workspace And SDD
 
+Use the [design index](specs/README.md) to find the owning plan and related contracts.
+
 - Odoo Project is the live task, status, owner and approval source.
 - All writes happen in the polyrepo workspace created by `mm-ops`.
 - Use branch `agent/odoo-<task-id>-<slug>` based on `19.0`.
